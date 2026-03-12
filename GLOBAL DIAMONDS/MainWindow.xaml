@@ -1,0 +1,59 @@
+﻿<Window x:Class="GLOBAL_DIAMONDS.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:GLOBAL_DIAMONDS"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="600" Width="800">
+    <Grid Background="Black">
+        <!-- Сетка -->
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1*"/>
+            <ColumnDefinition Width="20"/>
+            <ColumnDefinition Width="1*"/>
+        </Grid.ColumnDefinitions>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="20"/>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="70"/>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="30"/>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="30"/>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="30"/>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="30"/>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="10"/>
+
+        </Grid.RowDefinitions>
+
+        <!-- Картинка, логотип, и иконки -->
+        <Image Source="C:\Users\HP\source\repos\GLOBAL DIAMONDS\GLOBAL DIAMONDS\Resourses\Icons\Логотип Ювелирного магазина.png" Height="70" Width="250" Grid.Row="2" Grid.Column="0" HorizontalAlignment="Center"/>
+        <Image Source="C:\Users\HP\source\repos\GLOBAL DIAMONDS\GLOBAL DIAMONDS\Resourses\Image\Diamonds.png" Grid.Column="1" Margin="19,0,1,-34" Grid.RowSpan="13" Grid.ColumnSpan="2"/>
+        <Image Source="C:\Users\HP\source\repos\GLOBAL DIAMONDS\GLOBAL DIAMONDS\Resourses\Icons\Forward.png" Grid.Column="0" Grid.Row="4" Height="40" Width="40" VerticalAlignment="Center" HorizontalAlignment="Right" />
+        <Image Source="C:\Users\HP\source\repos\GLOBAL DIAMONDS\GLOBAL DIAMONDS\Resourses\Icons\Forward.png" Grid.Column="0" Grid.Row="6" Height="40" Width="40" VerticalAlignment="Center" HorizontalAlignment="Right" />
+        <Image Source="C:\Users\HP\source\repos\GLOBAL DIAMONDS\GLOBAL DIAMONDS\Resourses\Icons\Forward.png" Grid.Column="0" Grid.Row="8" Height="40" Width="40" VerticalAlignment="Center" HorizontalAlignment="Right" />
+        <Image Source="C:\Users\HP\source\repos\GLOBAL DIAMONDS\GLOBAL DIAMONDS\Resourses\Icons\Forward.png" Grid.Column="0" Grid.Row="10" Height="40" Width="40" VerticalAlignment="Center" HorizontalAlignment="Right" />
+        <Image Source="C:\Users\HP\source\repos\GLOBAL DIAMONDS\GLOBAL DIAMONDS\Resourses\Icons\Forward.png" Grid.Column="0" Grid.Row="12" Height="40" Width="40" VerticalAlignment="Center" HorizontalAlignment="Right"  />
+
+        <!-- Кнопки: Каталог товаров, Заказы, Подарочные сертификаты, Индивидуальный подбор украшения, Клиенты -->
+        <Button Content="Каталог товаров" Grid.Column="0" Grid.Row="4" HorizontalAlignment="Left" Height="50" Width="200" FontSize="25" FontWeight="Regular" Foreground="White" Background="Black" BorderBrush="Black" />
+        <Button Content="Заказы"  Grid.Column="0" Grid.Row="6" HorizontalAlignment="Left" Height="50" Width="100" FontSize="25" FontWeight="Regular" Foreground="White" Background="Black" BorderBrush="Black"/>
+        <Button Content="Подарочные сертификаты"  Grid.Column="0" Grid.Row="8" HorizontalAlignment="Left" Height="50" Width="320" FontSize="25" FontWeight="Regular" Foreground="White" Background="Black" BorderBrush="Black"/>
+        <Button Content="Индивидуальный подбор украшения"  Grid.Column="0" Grid.Row="10" HorizontalAlignment="Left" Height="50" Width="300" FontSize="25" FontWeight="Regular" Foreground="White" Background="Black" BorderBrush="Black"/>
+        <Button Content="Клиенты"  Grid.Column="0" Grid.Row="12" HorizontalAlignment="Left" Height="50" Width="110" FontSize="25" FontWeight="Regular" Foreground="White" Background="Black" BorderBrush="Black"/>
+
+        <!-- Линии под названия окон -->
+        <Label Content="_________________________________________________________________________________" Grid.Row="4" Grid.Column="0" FontSize="20" Foreground="White" VerticalAlignment="Top" HorizontalAlignment="Left" Width="390" Height="35" Margin="2,16,0,0" Grid.RowSpan="2"  />
+        <Label Content="_________________________________________________________________________________" Grid.Row="6" Grid.Column="0" FontSize="20" Foreground="White" VerticalAlignment="Top" HorizontalAlignment="Left" Width="390" Height="35" Margin="2,16,0,0" Grid.RowSpan="2"  />
+        <Label Content="_________________________________________________________________________________" Grid.Row="8" Grid.Column="0" FontSize="20" Foreground="White" VerticalAlignment="Top" HorizontalAlignment="Left" Width="390" Height="35" Margin="2,16,0,0" Grid.RowSpan="2"  />
+        <Label Content="_________________________________________________________________________________" Grid.Row="10" Grid.Column="0" FontSize="20" Foreground="White" VerticalAlignment="Top" HorizontalAlignment="Left" Width="390" Height="35" Margin="2,16,0,0" Grid.RowSpan="2"  />
+        <Label Content="_________________________________________________________________________________" Grid.Row="12" Grid.Column="0" FontSize="20" Foreground="White" VerticalAlignment="Top" HorizontalAlignment="Left" Width="390" Height="35" Margin="2,16,0,0" Grid.RowSpan="2"  />
+        
+    </Grid>
+</Window>
