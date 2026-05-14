@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:GLOBAL_DIAMONDS.View.Windows"
         mc:Ignorable="d"
-        Title="Registration" Height="650" Width="1000">
+        Title="Registration" Height="650" Width="1000" WindowStartupLocation="CenterScreen">
     
     <Window.Resources>
         <!-- Цветовая схема -->
@@ -376,7 +376,7 @@
 
 
                 <!-- Логин -->
-                <TextBlock Text="Логин"
+                <TextBlock Text="Код администратора"
           FontSize="14"
           FontWeight="SemiBold"
           Margin="0,0,0,5" Height="25"/>
@@ -406,24 +406,24 @@
                         Margin="0,0,0,5"/>
                 <TextBox x:Name="PhoneBox"
                       Margin="0,0,0,15"
-                      Text="+7 "/>
+                      />
 
                 <!-- Должность -->
                 <TextBlock Text="Должность"
                         FontSize="14"
                         FontWeight="SemiBold"
                         Margin="0,0,0,5"/>
-                <ComboBox x:Name="PositionBox"
+                <TextBox x:Name="DolgBox"
                        Margin="0,0,0,25">
-                    <ComboBoxItem Content="Администратор" />
-                </ComboBox>
+                    
+                </TextBox>
 
                 <!-- Кнопка регистрации -->
                 <Button Content="Зарегистрироваться"
                      Style="{StaticResource ModernButton}"
                      Height="50"
                      FontSize="18"
-                     Click="Button_Click" />
+                    x:Name="RegBtn" Click="RegBtn_Click"/>
 
             </StackPanel>
         </Grid>

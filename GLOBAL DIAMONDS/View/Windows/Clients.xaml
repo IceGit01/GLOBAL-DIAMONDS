@@ -8,7 +8,7 @@
         Title="Clients" Height="850" Width="1200">
     <Window.Resources>
         <!-- Цветовая схема -->
-        <Color x:Key="WhiteColor">#FFFF</Color>
+        <Color x:Key="WhiteColor">#FFF</Color>
         <Color x:Key="GoldColor">#FFD700</Color>
         <Color x:Key="DarkGoldColor">#B8860B</Color>
         <Color x:Key="LightGoldColor">#FFF0B5</Color>
@@ -32,7 +32,7 @@
         <!-- Стиль для TextBox (поиск) -->
         <Style x:Key="SearchBoxStyle" TargetType="TextBox">
             <Setter Property="Height" Value="45"/>
-            <Setter Property="Background" Value="#1E1E1E"/>
+            <Setter Property="Background" Value="#000"/>
             <Setter Property="Foreground" Value="White"/>
             <Setter Property="BorderBrush" Value="#333333"/>
             <Setter Property="BorderThickness" Value="2"/>
@@ -538,18 +538,13 @@
                     </StackPanel>
 
                     <!-- Список клиентов -->
-                    <ListView x:Name="InfoLV" Grid.Row="3" Grid.RowSpan="3" Margin="0,50,0,10">
+                    <ListView x:Name="InfoLV" Grid.Row="3" Grid.RowSpan="3" Margin="0,50,0,10" Background="Black" BorderBrush="Black">
                         <ListView.View>
                             <GridView>
-                                <GridViewColumn Header="" DisplayMemberBinding="{Binding }" Width="80"/>
-                                <GridViewColumn Header="" DisplayMemberBinding="{Binding }" Width="80"/>
-                                <GridViewColumn Header="" DisplayMemberBinding="{Binding }" Width="80"/>
-                                <GridViewColumn Header="" DisplayMemberBinding="{Binding }" Width="80" />
-                                <GridViewColumn Header="" DisplayMemberBinding="{Binding }" Width="80"/>
-                                <GridViewColumn Header="" DisplayMemberBinding="{Binding }" Width="80"/>
-                                <GridViewColumn Header="" DisplayMemberBinding="{Binding }" Width="80"/>
-                                <GridViewColumn Header="" DisplayMemberBinding="{Binding }" Width="80"/>
-                                <GridViewColumn Header="" DisplayMemberBinding="{Binding }" Width="80"/>
+                                <GridViewColumn Header="id" DisplayMemberBinding="{Binding id }" Width="50" />
+                                <GridViewColumn Header="ФИО" DisplayMemberBinding="{Binding FIO }" Width="120"/>
+                                <GridViewColumn Header="Номер телефона" DisplayMemberBinding="{Binding Phone_number }" Width="100"/>
+                                <GridViewColumn Header="id_Role" DisplayMemberBinding="{Binding Id_Role }" Width="70" />
                             </GridView>
                         </ListView.View>
                     </ListView>

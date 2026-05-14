@@ -15,5 +15,6 @@ namespace GLOBAL_DIAMONDS
     public partial class App : Application
     {
         public static Yakovenko_Ювелирка_BDEntities context = new Yakovenko_Ювелирка_BDEntities();
+        public static User user = new User();
     }
 }

@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:GLOBAL_DIAMONDS.View.Windows"
         mc:Ignorable="d"
-        Title="MainMenu" Height="850" Width="1200">
+        Title="MainMenu" Height="850" Width="1200"  WindowStartupLocation="CenterScreen" >
     
     <Window.Resources>
         <!-- Цветовая схема -->
@@ -428,22 +428,22 @@
                             <Button Grid.Column="0"
                                  Content="Новый товар"
                                  Tag="&#xE710;"
-                                 Style="{StaticResource IconButtonStyle}" x:Name="NewProduct" Click="NewProduct_Click"/>
+                                 Style="{StaticResource IconButtonStyle}" x:Name="New_Product" Click="New_Product_Click"  />
 
                             <Button Grid.Column="2"
                                  Content="Новый клиент"
                                  Tag="&#xE77B;"
-                                 Style="{StaticResource IconButtonStyle}" x:Name="NewClient" Click="NewClient_Click"/>
+                                 Style="{StaticResource IconButtonStyle}" x:Name="New_Client" Click="New_Client_Click" />
 
                             <Button Grid.Column="4"
                                  Content="Новый заказ"
                                  Tag="&#xE8F9;"
-                                 Style="{StaticResource IconButtonStyle}" x:Name="NewOrder" Click="NewOrder_Click"/>
+                                 Style="{StaticResource IconButtonStyle}" x:Name="New_Order" Click="New_Order_Click" />
 
                             <Button Grid.Column="6"
                                  Content="Создать отчет"
                                  Tag="&#xE9F9;"
-                                 Style="{StaticResource IconButtonStyle}" x:Name="CreateReport" Click="CreateReport_Click"/>
+                                 Style="{StaticResource IconButtonStyle}" x:Name="Create_Report" Click="Create_Report_Click" />
                         </Grid>
                     </StackPanel>
 

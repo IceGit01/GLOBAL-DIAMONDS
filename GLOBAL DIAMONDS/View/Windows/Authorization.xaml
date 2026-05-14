@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:GLOBAL_DIAMONDS.View.Windows"
         mc:Ignorable="d"
-        Title="Authorization" Height="650" Width="1000">
+        Title="Authorization" Height="650" Width="1000" WindowStartupLocation="CenterScreen">
     <Window.Resources>
         <!-- Цветовая схема -->
         <Color x:Key="WhiteColor">#FFFF</Color>
@@ -288,6 +288,7 @@
 
             <!-- Поле Код администратора -->
             <TextBlock Grid.Column="2" 
+                   
                     Grid.Row="3" 
                     Text="Код администратора"
                     FontSize="16"
@@ -296,6 +297,7 @@
                     Margin="0,5,0,0"/>
 
             <TextBox Grid.Column="2" 
+                 x:Name="LoginTb"
                   Grid.Row="4" 
                   Width="350"
                   HorizontalAlignment="Center"
@@ -311,6 +313,7 @@
                     Margin="0,5,0,0"/>
 
             <PasswordBox Grid.Column="2" 
+                         x:Name="PassTb"
                       Grid.Row="6" 
                       Width="350"
                       HorizontalAlignment="Center"
@@ -331,7 +334,7 @@
                  Style="{StaticResource ModernButton}"
                  Width="350"
                  HorizontalAlignment="Center"
-                 VerticalAlignment="Top" Click="Войти" />
+                 VerticalAlignment="Top" x:Name="LoginBtn" Click="LoginBtn_Click" />
            
 
             <!-- Нижняя панель с дополнительными кнопками -->
@@ -345,7 +348,7 @@
                 <!-- Кнопка "Регистрация" -->
                 <Button Content="Регистрация" 
                      Style="{StaticResource TextButtonStyle}"
-                     Margin="0,0,20,0" Click="Button_Click_2"/>
+                     Margin="0,0,20,0" x:Name="RegBtn" Click="RegBtn_Click"/>
 
                 <!-- Разделитель -->
                 <TextBlock Text="|" 

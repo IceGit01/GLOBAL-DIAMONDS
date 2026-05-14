@@ -158,7 +158,7 @@
             <Setter Property="Height" Value="40"/>
             <Setter Property="Background" Value="#1E1E1E"/>
             <Setter Property="Foreground" Value="White"/>
-            <Setter Property="BorderBrush" Value="#333333"/>
+            <Setter Property="BorderBrush" Value="Black"/>
             <Setter Property="BorderThickness" Value="2"/>
             <Setter Property="FontSize" Value="14"/>
             <Setter Property="Template">
@@ -599,8 +599,8 @@
                                     Margin="0,0,10,0"/>
 
                             <DatePicker 
-                                     Style="{StaticResource DatePickerStyle}"
-                                     Width="40"
+                                    BorderBrush="Black"
+                                     Width="105"
                                      Margin="0,0,10,0"/>
 
                             <TextBlock Text="—"
@@ -608,8 +608,8 @@
                                     Margin="0,0,10,0"/>
 
                             <DatePicker 
-                                     Style="{StaticResource DatePickerStyle}"
-                                     Width="40"
+                                     BorderBrush="Black"
+                                     Width="105"
                                      Margin="0,0,10,0"/>
 
                             <Button Content="Применить"

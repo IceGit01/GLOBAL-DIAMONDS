@@ -19,9 +19,16 @@ namespace GLOBAL_DIAMONDS.View.Windows
     /// </summary>
     public partial class MainMenu : Window
     {
+        private object loginCheck;
+
         public MainMenu()
         {
             InitializeComponent();
+        }
+
+        public MainMenu(object loginCheck)
+        {
+            this.loginCheck = loginCheck;
         }
 
         private void Button_Click(object sender, RoutedEventArgs e)
@@ -37,7 +44,7 @@ namespace GLOBAL_DIAMONDS.View.Windows
         {
             // Кнопка Клиенты
 
-           Clients  clients = new Clients();
+            Clients clients = new Clients();
             clients.ShowDialog();
             this.Close();
         }
@@ -55,34 +62,49 @@ namespace GLOBAL_DIAMONDS.View.Windows
         {
             // Кнопка Скидки и акции
 
-           
+            Discounts discounts = new Discounts();
+            discounts.ShowDialog();
+            this.Close();
         }
 
         private void Button_Click_4(object sender, RoutedEventArgs e)
         {
             // Кнопка Отчеты
 
-           
-        }
-
-        private void NewProduct_Click(object sender, RoutedEventArgs e)
-        {
 
         }
 
-        private void NewClient_Click(object sender, RoutedEventArgs e)
+        private void New_Order_Click(object sender, RoutedEventArgs e)
         {
+            // Кнопка новый заказ
+            AddOrder addOrder = new AddOrder();
+            addOrder.ShowDialog();
+            this.Close();
 
         }
 
-        private void NewOrder_Click(object sender, RoutedEventArgs e)
+        private void New_Product_Click(object sender, RoutedEventArgs e)
         {
+            // Кпопка новый товар
+            AddEditProduct addEditProduct = new AddEditProduct();
+            addEditProduct.ShowDialog();
+            this.Close();
 
         }
 
-        private void CreateReport_Click(object sender, RoutedEventArgs e)
+        private void New_Client_Click(object sender, RoutedEventArgs e)
         {
+            // Кнопка новый клиент
+            AddEditCustomer addEditCustomer = new AddEditCustomer();
+            addEditCustomer.ShowDialog();
+            this.Close();
+        }
+
+        private void Create_Report_Click(object sender, RoutedEventArgs e)
+        {
+            // Кнопка создать отчет
 
         }
     }
 }
+

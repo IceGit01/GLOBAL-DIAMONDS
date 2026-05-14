@@ -34,14 +34,7 @@ namespace GLOBAL_DIAMONDS.View.Windows
             this.Close();
         }
 
-        private void Войти(object sender, RoutedEventArgs e)
-        {
-           // Кнопка Войти
-
-            MainMenu mainMenu = new MainMenu();
-            mainMenu.ShowDialog();
-            this.Close();
-        }
+       
 
         private void Button_Click_1(object sender, RoutedEventArgs e)
         {
@@ -50,10 +43,35 @@ namespace GLOBAL_DIAMONDS.View.Windows
 
         }
 
-        private void Button_Click_2(object sender, RoutedEventArgs e)
+       
+
+        private void LoginBtn_Click(object sender, RoutedEventArgs e)
+        {
+            // Кнопка войти
+            if (string.IsNullOrWhiteSpace(LoginTb.Text))
+            {
+                MessageBox.Show("Введите код администратора!", "Ошибка",
+                              MessageBoxButton.OK, MessageBoxImage.Warning);
+                LoginTb.Focus();
+                return;
+            }
+
+            if (string.IsNullOrWhiteSpace(PassTb.Password))
+            {
+                MessageBox.Show("Введите пароль!", "Ошибка",
+                             MessageBoxButton.OK, MessageBoxImage.Warning);
+                LoginTb.Focus();
+                return;
+            }
+
+            MainMenu mainMenu = new MainMenu();
+            mainMenu.ShowDialog();
+            this.Close();
+        }
+
+        private void RegBtn_Click(object sender, RoutedEventArgs e)
         {
             // Кнопка регистрации
-
             Registration createAccount = new Registration();
             createAccount.ShowDialog();
             this.Close();

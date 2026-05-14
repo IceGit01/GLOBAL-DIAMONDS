@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:GLOBAL_DIAMONDS.View.Windows"
         mc:Ignorable="d"
-        Title="ProductCatalog" Height="850" Width="1200">
+        Title="ProductCatalog" Height="850" Width="1200" WindowStartupLocation="CenterScreen">
     
     <Window.Resources>
         <!-- Цветовая схема -->
@@ -32,7 +32,7 @@
         <!-- Стиль для TextBox (поиск) -->
         <Style x:Key="SearchBoxStyle" TargetType="TextBox">
             <Setter Property="Height" Value="45"/>
-            <Setter Property="Background" Value="#1E1E1E"/>
+            <Setter Property="Background" Value="#000"/>
             <Setter Property="Foreground" Value="White"/>
             <Setter Property="BorderBrush" Value="#333333"/>
             <Setter Property="BorderThickness" Value="2"/>
@@ -480,7 +480,7 @@
                     </StackPanel>
 
                     <!-- Сетка товаров -->
-                    <ListView x:Name="ProdiLV" Grid.Row="2" Margin="0,176,0,10" Grid.RowSpan="2">
+                    <ListView x:Name="ProdiLV" Grid.Row="2" Margin="0,176,0,10" Grid.RowSpan="2" Background="Black" BorderBrush="Black">
                         <ListView.View>
                             <GridView>
                                 <GridViewColumn Header="Id" DisplayMemberBinding="{Binding Id }" Width="40"/>

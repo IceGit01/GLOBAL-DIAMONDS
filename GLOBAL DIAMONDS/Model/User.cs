@@ -26,5 +26,7 @@ namespace GLOBAL_DIAMONDS.Model
     
         public virtual Order Order { get; set; }
         public virtual ICollection<Role> Role { get; set; }
+        public string Password { get; internal set; }
+        public object Login { get; internal set; }
     }
 }
