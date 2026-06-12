@@ -24,7 +24,21 @@ namespace GLOBAL_DIAMONDS.View.Windows
             InitializeComponent();
         }
 
-        private void Выход_Click(object sender, RoutedEventArgs e)
+        private void CloseButton_Click(object sender, RoutedEventArgs e)
+        {
+            MainMenu mainMenu = new MainMenu();
+            mainMenu.ShowDialog();
+            this.Close();
+        }
+
+        private void SaveOrderButton_Click(object sender, RoutedEventArgs e)
+        {
+            MainMenu mainMenu = new MainMenu();
+            mainMenu.ShowDialog();
+            this.Close();
+        }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
         {
             MainMenu mainMenu = new MainMenu();
             mainMenu.ShowDialog();

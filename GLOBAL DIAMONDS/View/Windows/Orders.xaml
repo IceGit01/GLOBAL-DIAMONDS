@@ -471,7 +471,7 @@
                                  Style="{StaticResource ActionButtonStyle}"
                                  Margin="0,0,10,0"
                                  />
-                           
+
                         </StackPanel>
                     </Grid>
 
@@ -601,7 +601,7 @@
                             <DatePicker 
                                     BorderBrush="Black"
                                      Width="105"
-                                     Margin="0,0,10,0"/>
+                                     Margin="0,0,10,0" VerticalAlignment="Center"/>
 
                             <TextBlock Text="—"
                                     VerticalAlignment="Center"
@@ -610,14 +610,14 @@
                             <DatePicker 
                                      BorderBrush="Black"
                                      Width="105"
-                                     Margin="0,0,10,0"/>
+                                     Margin="0,0,10,0" VerticalAlignment="Center"/>
 
                             <Button Content="Применить"
                                  Style="{StaticResource ActionButtonStyle}"
                                  Width="108"
                                 />
 
-                            <TextBlock Text="Найдено: 156 заказов"
+                            <TextBlock Text="Найдено: 5 заказов"
                                     VerticalAlignment="Center"
                                     Foreground="#999999"
                                     Margin="20,0,0,0"/>
@@ -625,176 +625,44 @@
                     </StackPanel>
 
                     <!-- Список заказов -->
-                    <ListView Grid.Row="3"
-                           Grid.RowSpan="2"
-                           Background="Transparent"
-                           BorderThickness="0"
-                           ScrollViewer.HorizontalScrollBarVisibility="Disabled"
-                           ItemsSource="{Binding}">
-                        <ListView.ItemTemplate>
-                            <DataTemplate>
-                                <Border Style="{StaticResource OrderCardStyle}"
-                                     Margin="0,0,0,10">
-                                    <Grid>
-                                        <Grid.RowDefinitions>
-                                            <RowDefinition Height="Auto"/>
-                                            <RowDefinition Height="Auto"/>
-                                        </Grid.RowDefinitions>
-
-                                        <!-- Основная информация -->
-                                        <Grid Grid.Row="0"
-                                           Margin="0,0,0,10">
-                                            <Grid.ColumnDefinitions>
-                                                <ColumnDefinition Width="120"/>
-                                                <ColumnDefinition Width="200"/>
-                                                <ColumnDefinition Width="150"/>
-                                                <ColumnDefinition Width="150"/>
-                                                <ColumnDefinition Width="120"/>
-                                                <ColumnDefinition Width="*"/>
-                                                <ColumnDefinition Width="Auto"/>
-                                            </Grid.ColumnDefinitions>
-
-                                            <!-- Номер заказа -->
-                                            <StackPanel Grid.Column="0">
-                                                <TextBlock Text="№ заказа"
-                                                        FontSize="11"
-                                                        Foreground="#999999"/>
-                                                <TextBlock Text="{Binding OrderNumber}"
-                                                        FontSize="16"
-                                                        FontWeight="Bold"
-                                                        Foreground="{StaticResource WhiteBrush}"/>
-                                            </StackPanel>
-
-                                            <!-- Клиент -->
-                                            <StackPanel Grid.Column="1">
-                                                <TextBlock Text="Клиент"
-                                                        FontSize="11"
-                                                        Foreground="#999999"/>
-                                                <TextBlock Text="{Binding CustomerName}"
-                                                        FontSize="14"
-                                                        FontWeight="SemiBold"/>
-                                                <TextBlock Text="{Binding CustomerPhone}"
-                                                        FontSize="11"
-                                                        Foreground="#999999"/>
-                                            </StackPanel>
-
-                                            <!-- Дата -->
-                                            <StackPanel Grid.Column="2">
-                                                <TextBlock Text="Дата"
-                                                        FontSize="11"
-                                                        Foreground="#999999"/>
-                                                <TextBlock Text="{Binding OrderDate, StringFormat=dd.MM.yyyy}"
-                                                        FontSize="14"/>
-                                                <TextBlock Text="{Binding OrderTime}"
-                                                        FontSize="11"
-                                                        Foreground="#999999"/>
-                                            </StackPanel>
-
-                                            <!-- Сумма -->
-                                            <StackPanel Grid.Column="3">
-                                                <TextBlock Text="Сумма"
-                                                        FontSize="11"
-                                                        Foreground="#999999"/>
-                                                <TextBlock Text="{Binding TotalAmount, StringFormat={}{0:N0} ₽}"
-                                                        FontSize="16"
-                                                        FontWeight="Bold"
-                                                        Foreground="{StaticResource GoldBrush}"/>
-                                                <TextBlock Text="{Binding PaymentMethod}"
-                                                        FontSize="11"
-                                                        Foreground="#999999"/>
-                                            </StackPanel>
-
-                                            <!-- Статус оплаты -->
-                                            <StackPanel Grid.Column="4">
-                                                <TextBlock Text="Оплата"
-                                                        FontSize="11"
-                                                        Foreground="#999999"/>
-                                                <Border Background="{Binding PaymentStatusColor}"
-                                                     CornerRadius="3"
-                                                     Padding="8,2"
-                                                     HorizontalAlignment="Left">
-                                                    <TextBlock Text="{Binding PaymentStatus}"
-                                                            FontSize="11"
-                                                            Foreground="White"/>
-                                                </Border>
-                                            </StackPanel>
-
-                                            <!-- Статус заказа -->
-                                            <StackPanel Grid.Column="5">
-                                                <TextBlock Text="Статус"
-                                                        FontSize="11"
-                                                        Foreground="#999999"/>
-                                                <Border Background="{Binding StatusColor}"
-                                                     CornerRadius="3"
-                                                     Padding="8,2"
-                                                     HorizontalAlignment="Left">
-                                                    <TextBlock Text="{Binding Status}"
-                                                            FontSize="11"
-                                                            Foreground="White"/>
-                                                </Border>
-                                            </StackPanel>
-
-                                            <!-- Кнопки действий -->
-                                            <StackPanel Grid.Column="6"
-                                                     Orientation="Horizontal"
-                                                     VerticalAlignment="Center">
-                                                <Button Content="&#xE70F;"
-                                                     FontFamily="Segoe MDL2 Assets"
-                                                     Style="{StaticResource ActionButtonStyle}"
-                                                     Width="35"
-                                                     Height="35"
-                                                     Margin="0,0,5,0"
-                                                     ToolTip="Редактировать"
-                                                     />
-                                                <Button Content="&#xE7B1;"
-                                                     FontFamily="Segoe MDL2 Assets"
-                                                     Style="{StaticResource ActionButtonStyle}"
-                                                     Width="35"
-                                                     Height="35"
-                                                     Margin="0,0,5,0"
-                                                     ToolTip="Детали"
-                                                     />
-                                                <Button Content="&#xE74D;"
-                                                     FontFamily="Segoe MDL2 Assets"
-                                                     Style="{StaticResource ActionButtonStyle}"
-                                                     Width="35"
-                                                     Height="35"
-                                                     ToolTip="Удалить"
-                                                     />
-                                            </StackPanel>
-                                        </Grid>
-
-                                        <!-- Состав заказа (кратко) -->
-                                        <WrapPanel Grid.Row="1">
-                                            <TextBlock Text="Товары:"
-                                                    FontSize="11"
-                                                    Foreground="#999999"
-                                                    Margin="0,0,5,0"
-                                                    VerticalAlignment="Center"/>
-                                            <TextBlock Text="{Binding ItemsSummary}"
-                                                    FontSize="12"
-                                                    Foreground="#CCCCCC"
-                                                    Margin="0,0,10,0"
-                                                    VerticalAlignment="Center"/>
-                                            <TextBlock Text="•"
-                                                    Foreground="#999999"
-                                                    Margin="0,0,10,0"
-                                                    VerticalAlignment="Center"/>
-                                            <TextBlock Text="Кол-во:"
-                                                    FontSize="11"
-                                                    Foreground="#999999"
-                                                    Margin="0,0,5,0"
-                                                    VerticalAlignment="Center"/>
-                                            <TextBlock Text="{Binding TotalItems, StringFormat={}{0} шт}"
-                                                    FontSize="12"
-                                                    Foreground="#CCCCCC"
-                                                    VerticalAlignment="Center"/>
-                                        </WrapPanel>
-                                    </Grid>
-                                </Border>
-                            </DataTemplate>
-                        </ListView.ItemTemplate>
+                    <ListView x:Name="Prodi_order" Grid.Row="2" Margin="0,176,0,10" Grid.RowSpan="2" Background="Black" BorderBrush="Black">
+                        <ListView.View>
+                            <GridView>
+                                <GridViewColumn Header="Id" DisplayMemberBinding="{Binding Id }" Width="40"/>
+                                <GridViewColumn Header="Date_order" DisplayMemberBinding="{Binding Date_order }" Width="100"/>
+                                <GridViewColumn Header="Id_User" DisplayMemberBinding="{Binding Id_User }" Width="150"/>
+                                <GridViewColumn Header="Id_Admin" DisplayMemberBinding="{Binding Id_Admin }" Width="70" />
+                            </GridView>
+                        </ListView.View>
                     </ListView>
+
+                    <!-- Состав заказа (кратко) -->
+                            <WrapPanel Grid.Row="1">
+                                <TextBlock Text="Товары:"
+                                                    FontSize="11"
+                                                    Foreground="#999999"
+                                                    Margin="0,0,5,0"
+                                                    VerticalAlignment="Center"/>
+                                <TextBlock Text="{Binding ItemsSummary}"
+                                                    FontSize="12"
+                                                    Foreground="#CCCCCC"
+                                                    Margin="0,0,10,0"
+                                                    VerticalAlignment="Center"/>
+                                <TextBlock Text="•"
+                                                    Foreground="#999999"
+                                                    Margin="0,0,10,0"
+                                                    VerticalAlignment="Center"/>
+                                <TextBlock Text="Кол-во:"
+                                                    FontSize="11"
+                                                    Foreground="#999999"
+                                                    Margin="0,0,5,0"
+                                                    VerticalAlignment="Center"/>
+                                <TextBlock Text="{Binding TotalItems, StringFormat={}{0} шт}"
+                                                    FontSize="12"
+                                                    Foreground="#CCCCCC"
+                                                    VerticalAlignment="Center"/>
+                            </WrapPanel>
+                       
                 </Grid>
             </ScrollViewer>
         </Grid>

@@ -341,7 +341,7 @@
                     <TextBlock Grid.Column="2" Text="" />
                     <TextBlock Grid.Column="3" Text="Вес (г)" VerticalAlignment="Center" FontWeight="SemiBold"/>
                     <TextBox x:Name="WeightBox" Grid.Column="4" Style="{StaticResource ModernTextBox}" 
-                             Text="0.00" PreviewTextInput="NumberOnly_PreviewTextInput"/>
+                             Text="0.00" />
                 </Grid>
 
                 <!-- Цена и Количество -->
@@ -355,11 +355,11 @@
                     </Grid.ColumnDefinitions>
                     <TextBlock Grid.Column="0" Text="Цена *" VerticalAlignment="Center" FontWeight="SemiBold"/>
                     <TextBox x:Name="PriceBox" Grid.Column="1" Style="{StaticResource ModernTextBox}" 
-                             Text="0" PreviewTextInput="NumberOnly_PreviewTextInput"/>
+                             Text="0" />
                     <TextBlock Grid.Column="2" Text="" />
                     <TextBlock Grid.Column="3" Text="Количество" VerticalAlignment="Center" FontWeight="SemiBold"/>
                     <TextBox x:Name="QuantityBox" Grid.Column="4" Style="{StaticResource ModernTextBox}" 
-                             Text="0" PreviewTextInput="NumberOnly_PreviewTextInput"/>
+                             Text="0"/>
                 </Grid>
 
                 <!-- Вставки/Камни -->
@@ -401,11 +401,11 @@
                 <!-- Кнопки -->
                 <StackPanel Grid.Row="12" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,25,0,20">
                     <Button Content="Отмена" Style="{StaticResource ActionButtonStyle}"
-                            Width="120" Margin="0,0,15,0" />
+                            Width="120" Margin="0,0,15,0" Click="Button_Click" />
                     <Button x:Name="SaveButton" Content="Сохранить" 
                             Style="{StaticResource ActionButtonStyle}"
                             Background="#4CAF50" BorderBrush="#4CAF50"
-                            Width="120" />
+                            Width="120" Click="SaveButton_Click" />
                 </StackPanel>
             </Grid>
         </ScrollViewer>

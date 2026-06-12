@@ -429,7 +429,7 @@
                         <!-- Кнопки действий -->
                         <StackPanel Grid.Column="2"
                                  Orientation="Horizontal">
-                            <Button Content="Добавить клиента"
+                            <Button Content="Новый клиент"
                                  Style="{StaticResource ActionButtonStyle}"
                                  Margin="0,0,10,0"
                                  />

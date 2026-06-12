@@ -78,5 +78,12 @@ namespace GLOBAL_DIAMONDS.View.Windows
             mainMenu.ShowDialog();
             this.Close();
         }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            Authorization authorization = new Authorization();
+            authorization.ShowDialog();
+            this.Close();
+        }
     }
 }

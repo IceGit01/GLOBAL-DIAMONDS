@@ -5,149 +5,217 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:GLOBAL_DIAMONDS.View.Windows"
         mc:Ignorable="d"
-        Title="AddOrder" Height="840" Width="900">
+         Title="AddOrder" Height="840" Width="900"
+        Background="Transparent"
+        WindowStartupLocation="CenterOwner">
+        
 
     <Window.Resources>
-        <!-- Цветовая схема -->
-        <SolidColorBrush x:Key="GoldBrush" Color="#FFD700"/>
-        <SolidColorBrush x:Key="WhiteBrush" Color="White"/>
-        <SolidColorBrush x:Key="DarkBgBrush" Color="#1E1E1E"/>
+    <!-- Цветовая схема -->
+    <SolidColorBrush x:Key="GoldBrush" Color="#FFD700"/>
+    <SolidColorBrush x:Key="WhiteBrush" Color="White"/>
+    <SolidColorBrush x:Key="DarkBgBrush" Color="#1E1E1E"/>
 
-        <!-- Стиль для TextBox -->
-        <Style x:Key="ModernTextBox" TargetType="TextBox">
-            <Setter Property="Height" Value="40"/>
-            <Setter Property="Background" Value="#1E1E1E"/>
-            <Setter Property="Foreground" Value="White"/>
-            <Setter Property="BorderBrush" Value="#333333"/>
-            <Setter Property="BorderThickness" Value="2"/>
-            <Setter Property="FontSize" Value="14"/>
-            <Setter Property="Padding" Value="10,5"/>
-            <Setter Property="CaretBrush" Value="{StaticResource WhiteBrush}"/>
-            <Setter Property="Template">
-                <Setter.Value>
-                    <ControlTemplate TargetType="TextBox">
-                        <Border Background="{TemplateBinding Background}"
+    <!-- Стиль для TextBox -->
+    <Style x:Key="ModernTextBox" TargetType="TextBox">
+        <Setter Property="Height" Value="40"/>
+        <Setter Property="Background" Value="#1E1E1E"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="BorderBrush" Value="#333333"/>
+        <Setter Property="BorderThickness" Value="2"/>
+        <Setter Property="FontSize" Value="14"/>
+        <Setter Property="Padding" Value="10,5"/>
+        <Setter Property="CaretBrush" Value="{StaticResource WhiteBrush}"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="TextBox">
+                    <Border Background="{TemplateBinding Background}"
                                 BorderBrush="{TemplateBinding BorderBrush}"
                                 BorderThickness="{TemplateBinding BorderThickness}"
                                 CornerRadius="8">
-                            <ScrollViewer x:Name="PART_ContentHost" 
+                        <ScrollViewer x:Name="PART_ContentHost" 
                                         Margin="5,0"
                                         VerticalAlignment="Center"/>
-                        </Border>
-                        <ControlTemplate.Triggers>
-                            <Trigger Property="IsMouseOver" Value="True">
-                                <Setter Property="BorderBrush" Value="{StaticResource WhiteBrush}"/>
-                            </Trigger>
-                            <Trigger Property="IsFocused" Value="True">
-                                <Setter Property="BorderBrush" Value="{StaticResource WhiteBrush}"/>
-                            </Trigger>
-                        </ControlTemplate.Triggers>
-                    </ControlTemplate>
-                </Setter.Value>
-            </Setter>
-        </Style>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="BorderBrush" Value="{StaticResource WhiteBrush}"/>
+                        </Trigger>
+                        <Trigger Property="IsFocused" Value="True">
+                            <Setter Property="BorderBrush" Value="{StaticResource WhiteBrush}"/>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
 
-        <!-- Стиль для ComboBox -->
-        <Style x:Key="ModernComboBox" TargetType="ComboBox">
-            <Setter Property="Height" Value="40"/>
-            <Setter Property="Background" Value="#1E1E1E"/>
-            <Setter Property="Foreground" Value="White"/>
-            <Setter Property="BorderBrush" Value="#333333"/>
-            <Setter Property="BorderThickness" Value="2"/>
-            <Setter Property="FontSize" Value="14"/>
-            <Setter Property="Padding" Value="10,5"/>
-            <Setter Property="Template">
-                <Setter.Value>
-                    <ControlTemplate TargetType="ComboBox">
-                        <Grid>
-                            <ToggleButton x:Name="ToggleButton"
+    <!-- Стиль для ComboBox -->
+    <Style x:Key="ModernComboBox" TargetType="ComboBox">
+        <Setter Property="Height" Value="40"/>
+        <Setter Property="Background" Value="#1E1E1E"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="BorderBrush" Value="#333333"/>
+        <Setter Property="BorderThickness" Value="2"/>
+        <Setter Property="FontSize" Value="14"/>
+        <Setter Property="Padding" Value="10,5"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="ComboBox">
+                    <Grid>
+                        <ToggleButton x:Name="ToggleButton"
                                         Grid.Column="2"
                                         IsChecked="{Binding IsDropDownOpen, Mode=TwoWay, RelativeSource={RelativeSource TemplatedParent}}"
                                         Background="Transparent"
                                         BorderBrush="{TemplateBinding BorderBrush}"
                                         BorderThickness="{TemplateBinding BorderThickness}">
-                                <ToggleButton.Template>
-                                    <ControlTemplate TargetType="ToggleButton">
-                                        <Border Background="{TemplateBinding Background}"
+                            <ToggleButton.Template>
+                                <ControlTemplate TargetType="ToggleButton">
+                                    <Border Background="{TemplateBinding Background}"
                                                 BorderBrush="{TemplateBinding BorderBrush}"
                                                 BorderThickness="{TemplateBinding BorderThickness}"
                                                 CornerRadius="8">
-                                            <Grid>
-                                                <Grid.ColumnDefinitions>
-                                                    <ColumnDefinition Width="*"/>
-                                                    <ColumnDefinition Width="Auto"/>
-                                                </Grid.ColumnDefinitions>
-                                                <ContentPresenter Grid.Column="0"
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="*"/>
+                                                <ColumnDefinition Width="Auto"/>
+                                            </Grid.ColumnDefinitions>
+                                            <ContentPresenter Grid.Column="0"
                                                                 Margin="10,0,0,0"
                                                                 VerticalAlignment="Center"
                                                                 Content="{Binding SelectionBoxItem, RelativeSource={RelativeSource AncestorType=ComboBox}}"/>
-                                                <Path Grid.Column="1"
+                                            <Path Grid.Column="1"
                                                     Data="M 0 0 L 4 4 L 8 0"
                                                     Stroke="White"
                                                     StrokeThickness="2"
                                                     Margin="0,0,10,0"
                                                     VerticalAlignment="Center"/>
-                                            </Grid>
-                                        </Border>
-                                    </ControlTemplate>
-                                </ToggleButton.Template>
-                            </ToggleButton>
-                            <Popup x:Name="Popup"
+                                        </Grid>
+                                    </Border>
+                                </ControlTemplate>
+                            </ToggleButton.Template>
+                        </ToggleButton>
+                        <Popup x:Name="Popup"
                                 IsOpen="{Binding IsDropDownOpen, RelativeSource={RelativeSource TemplatedParent}}"
                                 Placement="Bottom"
                                 PopupAnimation="Slide">
-                                <Border Background="#1E1E1E"
+                            <Border Background="#1E1E1E"
                                         BorderBrush="#333333"
                                         BorderThickness="2"
                                         CornerRadius="8"
                                         MaxHeight="200">
-                                    <ScrollViewer>
-                                        <ItemsPresenter/>
-                                    </ScrollViewer>
-                                </Border>
-                            </Popup>
-                        </Grid>
-                        <ControlTemplate.Triggers>
-                            <Trigger Property="IsMouseOver" Value="True">
-                                <Setter Property="BorderBrush" Value="{StaticResource WhiteBrush}"/>
-                            </Trigger>
-                        </ControlTemplate.Triggers>
-                    </ControlTemplate>
-                </Setter.Value>
-            </Setter>
-        </Style>
+                                <ScrollViewer>
+                                    <ItemsPresenter/>
+                                </ScrollViewer>
+                            </Border>
+                        </Popup>
+                    </Grid>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="BorderBrush" Value="{StaticResource WhiteBrush}"/>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
 
-        <!-- Стиль для кнопок -->
-        <Style x:Key="ActionButtonStyle" TargetType="Button">
-            <Setter Property="Height" Value="40"/>
-            <Setter Property="Background" Value="Transparent"/>
-            <Setter Property="Foreground" Value="White"/>
-            <Setter Property="BorderBrush" Value="#333333"/>
-            <Setter Property="BorderThickness" Value="1"/>
-            <Setter Property="FontSize" Value="14"/>
-            <Setter Property="Cursor" Value="Hand"/>
-            <Setter Property="Padding" Value="15,0"/>
-            <Setter Property="Template">
-                <Setter.Value>
-                    <ControlTemplate TargetType="Button">
-                        <Border Background="{TemplateBinding Background}"
+    <!-- Стиль для NumericTextBox -->
+    <Style x:Key="NumericTextBox" TargetType="TextBox">
+        <Setter Property="Height" Value="40"/>
+        <Setter Property="Background" Value="#1E1E1E"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="BorderBrush" Value="#333333"/>
+        <Setter Property="BorderThickness" Value="2"/>
+        <Setter Property="FontSize" Value="14"/>
+        <Setter Property="TextAlignment" Value="Center"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="TextBox">
+                    <Border Background="{TemplateBinding Background}"
                                 BorderBrush="{TemplateBinding BorderBrush}"
                                 BorderThickness="{TemplateBinding BorderThickness}"
-                                CornerRadius="5">
-                            <ContentPresenter HorizontalAlignment="Center"
+                                CornerRadius="8">
+                        <ScrollViewer x:Name="PART_ContentHost" 
+                                        Margin="5,0"
+                                        VerticalAlignment="Center"/>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="BorderBrush" Value="{StaticResource WhiteBrush}"/>
+                        </Trigger>
+                        <Trigger Property="IsFocused" Value="True">
+                            <Setter Property="BorderBrush" Value="{StaticResource WhiteBrush}"/>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <!-- Стиль для кнопок -->
+    <Style x:Key="ActionButtonStyle" TargetType="Button">
+        <Setter Property="Height" Value="40"/>
+        <Setter Property="Background" Value="Transparent"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="BorderBrush" Value="#333333"/>
+        <Setter Property="BorderThickness" Value="1"/>
+        <Setter Property="FontSize" Value="14"/>
+        <Setter Property="Cursor" Value="Hand"/>
+        <Setter Property="Padding" Value="15,0"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="Button">
+                    <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="8">
+                        <ContentPresenter HorizontalAlignment="Center"
                                             VerticalAlignment="Center"
                                             Margin="{TemplateBinding Padding}"/>
-                        </Border>
-                        <ControlTemplate.Triggers>
-                            <Trigger Property="IsMouseOver" Value="True">
-                                <Setter Property="Background" Value="#4CFFFFFF"/>
-                                <Setter Property="BorderBrush" Value="{StaticResource WhiteBrush}"/>
-                            </Trigger>
-                        </ControlTemplate.Triggers>
-                    </ControlTemplate>
-                </Setter.Value>
-            </Setter>
-        </Style>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter Property="Background" Value="#4CFFFFFF"/>
+                            <Setter Property="BorderBrush" Value="{StaticResource WhiteBrush}"/>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <!-- Стиль для ListView -->
+    <Style TargetType="ListView">
+        <Setter Property="Background" Value="#1E1E1E"/>
+        <Setter Property="BorderBrush" Value="#333333"/>
+        <Setter Property="BorderThickness" Value="2"/>
+        
+        <Setter Property="FontSize" Value="14"/>
+    </Style>
+
+    <Style TargetType="ListViewItem">
+        <Setter Property="Background" Value="Transparent"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="Padding" Value="10,5"/>
+        <Style.Triggers>
+            <Trigger Property="IsMouseOver" Value="True">
+                <Setter Property="Background" Value="#2A2A2A"/>
+            </Trigger>
+            <Trigger Property="IsSelected" Value="True">
+                <Setter Property="Background" Value="#333333"/>
+            </Trigger>
+        </Style.Triggers>
+    </Style>
+
+    <Style TargetType="GridViewColumnHeader">
+        <Setter Property="Background" Value="#2A2A2A"/>
+        <Setter Property="Foreground" Value="{StaticResource WhiteBrush}"/>
+        <Setter Property="FontWeight" Value="SemiBold"/>
+        <Setter Property="Height" Value="40"/>
+        <Setter Property="BorderBrush" Value="#333333"/>
+        <Setter Property="BorderThickness" Value="0,0,1,1"/>
+    </Style>
     </Window.Resources>
 
     <Border Background="Black" CornerRadius="20" Padding="0">
@@ -158,6 +226,7 @@
         <Grid Margin="30">
             <Grid.RowDefinitions>
                 <RowDefinition Height="60"/>
+                <RowDefinition Height="Auto"/>
                 <RowDefinition Height="Auto"/>
                 <RowDefinition Height="Auto"/>
                 <RowDefinition Height="Auto"/>
@@ -179,13 +248,13 @@
                            VerticalAlignment="Center"/>
                 <Button Grid.Column="1" Content="✕" 
                         Background="Transparent" Foreground="#666666"
-                        BorderThickness="0" FontSize="20" Cursor="Hand" x:Name="Выход" Click="Выход_Click"
-                       />
+                        BorderThickness="0" FontSize="20" Cursor="Hand" 
+                        x:Name="CloseButton" Click="CloseButton_Click"/>
             </Grid>
 
             <!-- Выбор клиента -->
             <StackPanel Grid.Row="1" Margin="0,10">
-                <TextBlock Text="Клиент" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,5"/>
+                <TextBlock Text="Клиент" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,5" Foreground="{StaticResource WhiteBrush}"/>
                 <ComboBox x:Name="CustomerComboBox" Style="{StaticResource ModernComboBox}"
                          >
                     <ComboBoxItem Content="Новый клиент"/>
@@ -205,10 +274,11 @@
                             Background="#333333" CornerRadius="25" Margin="0,0,15,0">
                         <TextBlock x:Name="CustomerInitials" Text="ИИ"
                                    FontSize="18" FontWeight="Bold"
-                                   HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                                   Foreground="{StaticResource WhiteBrush}"/>
                     </Border>
                     <StackPanel Grid.Column="1">
-                        <TextBlock x:Name="CustomerFullName" Text="Иванов И.И." FontWeight="Bold"/>
+                        <TextBlock x:Name="CustomerFullName" Text="Иванов И.И." FontWeight="Bold" Foreground="{StaticResource WhiteBrush}"/>
                         <TextBlock x:Name="CustomerPhone" Text="+7 (999) 123-45-67" FontSize="12" Foreground="#999999"/>
                         <TextBlock x:Name="CustomerEmail" Text="ivanov@email.com" FontSize="12" Foreground="#999999"/>
                     </StackPanel>
@@ -233,22 +303,23 @@
                     </Grid.ColumnDefinitions>
 
                     <TextBlock Grid.Row="0" Grid.ColumnSpan="3" 
-                               Text="Новый клиент" FontWeight="Bold" Margin="0,0,0,10"/>
+                               Text="Новый клиент" FontWeight="Bold" Margin="0,0,0,10" 
+                               Foreground="{StaticResource WhiteBrush}"/>
 
                     <TextBox x:Name="NewFirstName" Grid.Row="1" Grid.Column="0"
-                             Style="{StaticResource ModernTextBox}"/>
+                             Style="{StaticResource ModernTextBox}" Text="Имя"/>
                     <TextBox x:Name="NewLastName" Grid.Row="1" Grid.Column="2"
-                             Style="{StaticResource ModernTextBox}"/>
+                             Style="{StaticResource ModernTextBox}" Text="Фамилия"/>
                     <TextBox x:Name="NewPhone" Grid.Row="2" Grid.Column="0"
-                             Style="{StaticResource ModernTextBox}" Margin="0,10,0,0"/>
+                             Style="{StaticResource ModernTextBox}" Margin="0,10,0,0" Text="Телефон"/>
                     <TextBox x:Name="NewEmail" Grid.Row="2" Grid.Column="2"
-                             Style="{StaticResource ModernTextBox}"  Margin="0,10,0,0"/>
+                             Style="{StaticResource ModernTextBox}" Margin="0,10,0,0" Text="Email"/>
                 </Grid>
             </Border>
 
             <!-- Выбор товара -->
             <StackPanel Grid.Row="3" Margin="0,20">
-                <TextBlock Text="Добавить товар" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,5"/>
+                <TextBlock Text="Добавить товар" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,5" Foreground="{StaticResource WhiteBrush}"/>
                 <Grid>
                     <Grid.ColumnDefinitions>
                         <ColumnDefinition Width="*"/>
@@ -258,48 +329,11 @@
                               Style="{StaticResource ModernComboBox}"
                               DisplayMemberPath="Name"
                              />
-                    <Button Grid.Column="1" Content="Добавить" 
-                            Style="{StaticResource ActionButtonStyle}"
-                            Margin="10,0,0,0" />
+                    
                 </Grid>
             </StackPanel>
 
-            <!-- Список товаров в заказе -->
-            <StackPanel Grid.Row="4" Margin="0,10">
-                <TextBlock Text="Товары в заказе" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,5"/>
-                <ListView x:Name="OrderItemsListView" Height="200"
-                          Background="#1E1E1E" BorderBrush="#333333" BorderThickness="2"
-                         >
-                    <ListView.View>
-                        <GridView>
-                            <GridViewColumn Header="Товар" Width="250" DisplayMemberBinding="{Binding ProductName}"/>
-                            <GridViewColumn Header="Цена" Width="100" DisplayMemberBinding="{Binding Price, StringFormat={}{0:N0} ₽}"/>
-                            <GridViewColumn Header="Кол-во" Width="80">
-                                <GridViewColumn.CellTemplate>
-                                    <DataTemplate>
-                                        <TextBox Text="{Binding Quantity, UpdateSourceTrigger=PropertyChanged}"
-                                                 Width="60" Height="30" TextAlignment="Center"
-                                                 Background="#333333" Foreground="White"
-                                                 BorderThickness="0" 
-                                                />
-                                    </DataTemplate>
-                                </GridViewColumn.CellTemplate>
-                            </GridViewColumn>
-                            <GridViewColumn Header="Сумма" Width="100" 
-                                            DisplayMemberBinding="{Binding Total, StringFormat={}{0:N0} ₽}"/>
-                            <GridViewColumn Header="" Width="50">
-                                <GridViewColumn.CellTemplate>
-                                    <DataTemplate>
-                                        <Button Content="✕" Background="Transparent" 
-                                                BorderThickness="0" Foreground="#F44336"
-                                                Tag="{Binding}"/>
-                                    </DataTemplate>
-                                </GridViewColumn.CellTemplate>
-                            </GridViewColumn>
-                        </GridView>
-                    </ListView.View>
-                </ListView>
-            </StackPanel>
+           
 
             <!-- Итого -->
             <Border Grid.Row="5" Background="#2A2A2A" CornerRadius="10" Padding="15" Margin="0,15">
@@ -309,7 +343,7 @@
                         <ColumnDefinition Width="Auto"/>
                     </Grid.ColumnDefinitions>
                     <StackPanel>
-                        <TextBlock Text="ИТОГО:" FontSize="16" FontWeight="Bold" Foreground="White"/>
+                        <TextBlock Text="ИТОГО:" FontSize="16" FontWeight="Bold" Foreground="{StaticResource WhiteBrush}"/>
                         <TextBlock x:Name="TotalItemsText" Text="0 товаров" FontSize="12" Foreground="#999999"/>
                     </StackPanel>
                     <TextBlock x:Name="TotalAmountText" Grid.Column="1" 
@@ -320,8 +354,8 @@
 
             <!-- Способ оплаты -->
             <StackPanel Grid.Row="6" Margin="0,10">
-                <TextBlock Text="Способ оплаты" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,5"/>
-                <ComboBox x:Name="PaymentComboBox" Style="{StaticResource ModernComboBox}" Width="200">
+                <TextBlock Text="Способ оплаты" FontSize="14" FontWeight="SemiBold" Margin="0,0,0,5" Foreground="{StaticResource WhiteBrush}"/>
+                <ComboBox x:Name="PaymentComboBox" Style="{StaticResource ModernComboBox}" Width="250">
                     <ComboBoxItem Content="Наличные" IsSelected="True"/>
                     <ComboBoxItem Content="Банковская карта"/>
                     <ComboBoxItem Content="Рассрочка"/>
@@ -331,9 +365,9 @@
             <!-- Кнопки -->
             <StackPanel Grid.Row="7" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,20">
                 <Button Content="Отмена" Style="{StaticResource ActionButtonStyle}"
-                        Width="100" Margin="0,0,10,0" />
-                <Button Content="Оформить заказ" Background="#4CAF50" BorderBrush="#4CAF50"
-                        Style="{StaticResource ActionButtonStyle}" Width="150"/>
+                        Width="100" Margin="0,0,15,0" Click="Button_Click" />
+                <Button x:Name="SaveOrderButton" Content="Оформить заказ" Background="#4CAF50" BorderBrush="#4CAF50"
+                        Style="{StaticResource ActionButtonStyle}" Click="SaveOrderButton_Click" Width="150" />
             </StackPanel>
         </Grid>
     </Border>

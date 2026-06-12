@@ -1,4 +1,5 @@
-﻿using System;
+﻿using GLOBAL_DIAMONDS.Model;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -19,9 +20,11 @@ namespace GLOBAL_DIAMONDS.View.Windows
     /// </summary>
     public partial class Orders : Window
     {
+        private List<Order> orders = App.context.Order.ToList();
         public Orders()
         {
             InitializeComponent();
+            Prodi_order.ItemsSource = orders;
         }
 
         private void Button_Click(object sender, RoutedEventArgs e)

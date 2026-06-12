@@ -422,16 +422,11 @@
                         <!-- Кнопки действий -->
                         <StackPanel Grid.Column="2"
                                 Orientation="Horizontal">
-                            <Button Content="Добавить товар"
+                            <Button Content="Новый товар"
                                 Style="{StaticResource ActionButtonStyle}"
                                 Margin="0,0,10,0"
                                />
-                            <Button Content="0"
-                                Tag="&#xE74E;"
-                                FontFamily="Segoe MDL2 Assets"
-                                Style="{StaticResource ActionButtonStyle}"
-                                Width="44"
-                               />
+                           
                         </StackPanel>
                     </Grid>
 

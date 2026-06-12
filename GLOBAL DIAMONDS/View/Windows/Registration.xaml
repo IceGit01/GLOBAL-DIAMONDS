@@ -339,6 +339,7 @@
                  VerticalAlignment="Top"
                  Margin="452,0,0,0"
                  Cursor="Hand"
+                  Click="Button_Click"
                 />
 
             <!-- Левая колонка с изображением бриллиантов -->

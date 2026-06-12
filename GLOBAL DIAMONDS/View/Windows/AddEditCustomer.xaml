@@ -283,11 +283,11 @@
             <!-- Кнопки -->
             <StackPanel Grid.Row="11" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,20">
                 <Button Content="Отмена" Style="{StaticResource ActionButtonStyle}"
-                        Width="120" Margin="0,0,15,0"/>
+                        Width="120" Margin="0,0,15,0" Click="Button_Click"/>
                 <Button x:Name="SaveButton" Content="Сохранить" 
                         Style="{StaticResource ActionButtonStyle}"
                         Background="#4CAF50" BorderBrush="#4CAF50"
-                        Width="120"/>
+                        Width="120" Click="SaveButton_Click"/>
             </StackPanel>
         </Grid>
     </Border>
