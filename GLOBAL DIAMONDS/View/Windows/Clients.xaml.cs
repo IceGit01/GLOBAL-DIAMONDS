@@ -30,7 +30,14 @@ namespace GLOBAL_DIAMONDS.View.Windows
         private void Button_Click(object sender, RoutedEventArgs e)
         {
             MainMenu mainMenu = new MainMenu();
-            mainMenu.ShowDialog();
+            mainMenu.Show();
+            this.Close();
+        }
+
+        private void Button_Click_1(object sender, RoutedEventArgs e)
+        {
+            AddEditCustomer addEditCustomer = new AddEditCustomer();
+            addEditCustomer.ShowDialog();
             this.Close();
         }
     }

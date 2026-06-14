@@ -32,7 +32,14 @@ namespace GLOBAL_DIAMONDS.View.Windows
         private void CloseButton_Click(object sender, RoutedEventArgs e)
         {
             MainMenu mainMenu = new MainMenu();
-            mainMenu.ShowDialog();
+            mainMenu.Show();
+            this.Close();
+        }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            AddReport addReport = new AddReport();
+            addReport.ShowDialog();
             this.Close();
         }
     }

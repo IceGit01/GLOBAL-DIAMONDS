@@ -432,7 +432,7 @@
                             <Button Content="Новый клиент"
                                  Style="{StaticResource ActionButtonStyle}"
                                  Margin="0,0,10,0"
-                                 />
+                                 Click="Button_Click_1"/>
 
                         </StackPanel>
                     </Grid>

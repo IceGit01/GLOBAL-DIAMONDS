@@ -26,8 +26,8 @@ namespace GLOBAL_DIAMONDS.View.Windows
 
         private void Выход_Click(object sender, RoutedEventArgs e)
         {
-            MainMenu mainMenu = new MainMenu();
-            mainMenu.ShowDialog();
+            Clients clients  = new Clients();
+            clients.Show();
             this.Close();
         }
 

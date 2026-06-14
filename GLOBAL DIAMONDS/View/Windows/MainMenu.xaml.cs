@@ -38,7 +38,7 @@ namespace GLOBAL_DIAMONDS.View.Windows
 
             ProductCatalog productcatalog = new ProductCatalog();
             productcatalog.ShowDialog();
-            
+            this.Close();
         }
 
         private void Button_Click_1(object sender, RoutedEventArgs e)
@@ -47,7 +47,7 @@ namespace GLOBAL_DIAMONDS.View.Windows
 
             Clients clients = new Clients();
             clients.ShowDialog();
-            
+            this.Close();
         }
 
         private void Button_Click_2(object sender, RoutedEventArgs e)
@@ -56,7 +56,7 @@ namespace GLOBAL_DIAMONDS.View.Windows
 
             Orders orders = new Orders();
             orders.ShowDialog();
-            
+            this.Close();
         }
 
         private void Button_Click_3(object sender, RoutedEventArgs e)
@@ -65,7 +65,7 @@ namespace GLOBAL_DIAMONDS.View.Windows
 
             Discounts discounts = new Discounts();
             discounts.ShowDialog();
-            
+            this.Close();
         }
 
         private void Button_Click_4(object sender, RoutedEventArgs e)
@@ -73,7 +73,7 @@ namespace GLOBAL_DIAMONDS.View.Windows
             // Кнопка Отчеты
             Reports reports = new Reports();
             reports.ShowDialog();
-
+            this.Close();
         }
 
         private void New_Order_Click(object sender, RoutedEventArgs e)
@@ -81,6 +81,7 @@ namespace GLOBAL_DIAMONDS.View.Windows
             // Кнопка новый заказ
             AddOrder addOrder = new AddOrder();
             addOrder.ShowDialog();
+           
             
 
         }
@@ -90,7 +91,7 @@ namespace GLOBAL_DIAMONDS.View.Windows
             // Кпопка новый товар
             AddEditProduct addEditProduct = new AddEditProduct();
             addEditProduct.ShowDialog();
-           
+            
 
         }
 
@@ -107,6 +108,7 @@ namespace GLOBAL_DIAMONDS.View.Windows
             // Кнопка создать отчет
             AddReport addReport = new AddReport();
             addReport.ShowDialog();
+           
         }
 
        
@@ -116,6 +118,7 @@ namespace GLOBAL_DIAMONDS.View.Windows
             // Кнопка Выход из аккаунта на окно авторизация
             Authorization authorization = new Authorization();
             authorization.ShowDialog();
+            this.Close();
         }
     }
 }

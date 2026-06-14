@@ -26,8 +26,8 @@ namespace GLOBAL_DIAMONDS.View.Windows
 
         private void CloseButton_Click(object sender, RoutedEventArgs e)
         {
-            MainMenu mainMenu = new MainMenu();
-            mainMenu.ShowDialog();
+            Orders orders = new Orders();
+            orders.Show();
             this.Close();
         }
 

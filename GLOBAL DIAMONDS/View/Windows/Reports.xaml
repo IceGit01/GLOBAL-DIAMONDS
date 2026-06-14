@@ -468,7 +468,7 @@
                             <Button Content="Новый отчет" 
                                     Style="{StaticResource ActionButtonStyle}"
                                     Margin="0,0,10,0"
-                                   />
+                                   Click="Button_Click"/>
                            
                         </StackPanel>
                     </Grid>
